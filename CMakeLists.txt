@@ -1,6 +1,8 @@
+project(osmctools)
+
 cmake_minimum_required(VERSION 3.6)
 
-add_compile_options("-O3")
+add_compile_options(-O3 -march=native -ffast-math -flto)
 
 add_executable(osmupdate osmupdate.c)
 add_executable(osmfilter osmfilter.c)
